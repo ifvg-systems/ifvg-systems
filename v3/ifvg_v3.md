@@ -8,7 +8,11 @@
 > **Hardware-Readiness:** Bereit für die Adaption auf reale Schwarm-Plattformen  
 > **Schutzstatus:** DPMA-Anmeldung anhängig | Black-Box-Telemetrieauswertung
 
-[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+---
+
+<div align="center">
+[Zurück zur Hauptübersicht] (https://github.com/ifvg-systems)
+</div>
 
 ---
 
