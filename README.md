@@ -24,7 +24,7 @@ Baseline stabilization and protection against GNSS jamming, signal interference,
 *   **[IFVG v2.0 |  EW Resilience & Adaptive Signature & Camouflage Control](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/fe32154c1200d90c29392960004789eba6d558f1/ifvg_v2/readme_v2.md)**  
 Full 3D spoofing/jamming immunity, kinematic evasive maneuvers (Level 3), and adaptive emission control (**EMCON** signature suppression)
   
-*   **[IFVG v3.0 | SAR-Swarm](https://github.com/traegerton-ai/Stealth-SMS-Ping)**  
+*   **[IFVG v3.0 | SAR-Swarm](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/fe32154c1200d90c29392960004789eba6d558f1/ifvg_v3/v3_Readme.md)**  
 Multi-drone swarm coordination, corridor integrity monitoring, and prioritized target alert transmission under active interference.
 
 *   **[IFVG V4.0 | Object Guard Swarm](https://github.com/traegerton-ai/UCOP-Framework)**  
