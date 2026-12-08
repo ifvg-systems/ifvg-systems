@@ -21,7 +21,7 @@ The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive determin
 *   **[IFVG v1.0 | 3D-EW-Resilience](https://github.com/traegerton-ai/Cross-Species-Interface-Architecture)**  
 Baseline stabilization and protection against GNSS jamming, signal interference, and impulse disruptions
 
-*   **[IFVG v2.0 |  EW Resilience & Adaptive Signature & Camouflage Control](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/ifvg_v2/readme_v2.md)**  
+*   **[IFVG v2.0 |  EW Resilience & Adaptive Signature & Camouflage Control](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/4dfd40f7d2180c5e74ef2fcc06a5e81718af778f/ifvg_v2/readme_v2.md)**  
 Full 3D spoofing/jamming immunity, kinematic evasive maneuvers (Level 3), and adaptive emission control (**EMCON** signature suppression)
   
 *   **[IFVG v3.0 | SAR-Swarm](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/ifvg_v3/v3_Readme.md)**  
