@@ -2,9 +2,9 @@
 
 # 🛡️ IFVG Systems | Inline Flight Validation Gate
 
-*Deterministic, Model- & Hardware-Agnostic Runtime Governance for Autonomous Unmanned Aerial Systems (UAS)*
+*<div align="center">Deterministic, Model- & Hardware-Agnostic Runtime Governance for Autonomous Unmanned Aerial Systems (UAS)</div>*
 
-<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware </div>
+*<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware</div>*
 
 ---
 
