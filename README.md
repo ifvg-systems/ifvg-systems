@@ -1,6 +1,6 @@
 <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
 
-# 🛡️ IFVG Systems | Inline Flight Validation Gate
+# <div align="center"> 🛡️ IFVG Systems | Inline Flight Validation Gate</div>
 
 *<div align="center">Deterministic, Model- & Hardware-Agnostic Runtime Governance for Autonomous Unmanned Aerial Systems (UAS)</div>*
 
