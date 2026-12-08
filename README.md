@@ -4,7 +4,7 @@
 
 *Deterministic, Model- & Hardware-Agnostic Runtime Governance for Autonomous Unmanned Aerial Systems (UAS)*
 
-<Center>autopilot --> 🛡️IFVG🛡️ --> Hardware </Center>
+<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware </div>
 
 ---
 
