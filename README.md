@@ -12,7 +12,6 @@
 
 The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive deterministic middleware layer positioned directly between the flight controller (autopilot) and the hardware actuators. Without requiring modifications to the flight control core or additional hardware, IFVG validates, reconstructs, and governs flight commands in real time.
 
-* **Primary Repository:** [Inline-Flight-Validation-Gate-IFVG-](https://github.com)
 * **Hardware & Model Agnostic:** Compatible with standard flight stacks (e.g., ArduPilot SITL / hardware).
 * **Deterministic 7-Layer Pipeline:** Real-time anomaly filtering (Local Consistency Violations / LCV) and trajectory reconstruction.
 * **Black-Box Verified:** Proven resilience under combined 3D electronic warfare (EW), spoofing, jamming, and oscillatory interference.
