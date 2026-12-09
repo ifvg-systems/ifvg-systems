@@ -1,7 +1,8 @@
 # 🎥 IFVG – Mission Planner A/B-Flugvideos & 3D-Simulationen
 
 <p align="center">
-  <img src="DEIN_LOGO_PFAD.png" alt="IFVG Logo" width="420"><br><br>
+  <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
+  <br><br>
   <b>Visueller A/B-Validierungsnachweis im Mission Planner (ArduPilot SITL, 3D-Simulation)</b><br>
   Direkter Echtzeit-Vergleich ungeschützter Referenzläufe (<i>Baseline</i>) gegen die deterministische Inline-Validierung (<i>IFVG</i>).<br><br>
   <img src="https://shields.io" alt="ArduPilot SITL">
