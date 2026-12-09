@@ -27,7 +27,7 @@ Full 3D spoofing/jamming immunity, kinematic evasive maneuvers (Level 3), and ad
 ✅    **[IFVG v3.0 | SAR-Swarm](v3/ifvg_v3.md)**  
 Multi-drone swarm coordination, corridor integrity monitoring, and prioritized target alert transmission under active interference.
 
-📍*   **[IFVG v4.0 | Object Guard Swarm](https://github.com/traegerton-ai/UCOP-Framework)**  
+📍   **[IFVG v4.0 | Object Guard Swarm](https://github.com/traegerton-ai/UCOP-Framework)**  
 High-dynamic counter-UAS and autonomous drone interception governance. 
 
 ---  
