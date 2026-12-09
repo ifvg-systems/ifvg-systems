@@ -4,6 +4,7 @@
 
 *<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware</div>*
 
+[Technology Executive Summary]
 ---  
 
 ## ⚙️ Core Architecture
