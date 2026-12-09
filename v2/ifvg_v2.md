@@ -1,7 +1,8 @@
-<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/3746d5f1-c697-4b0a-9839-44e19180f946" />
-
-
 # IFVG v2.0 – 3D-EW-Resilienz, Signatursteuerung & Evasive Governance
+
+<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/3746d5f1-c697-4b0a-9839-44e19180f946" />  
+
+---
 
 > **Validierte Testumgebung:** 3D-Simulation (ArduPilot SITL / MAVLink / Mission Planner)  
 > **Missionsdauer:** 210,1 s (1.915 Takte) unter kombiniertem 3D-EW-Mischbeschuss (W1–W6)  
