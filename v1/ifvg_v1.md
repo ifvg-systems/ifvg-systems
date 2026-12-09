@@ -9,6 +9,9 @@ Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-R
 Erfinder / Konzepturheber: Christian Pohl (`ifvg-systems`)
 Dokumenttyp: Technology Briefing & Executive Teaser
 
+[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf) 
+
+
   [Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
 
 </div>
