@@ -4,7 +4,7 @@
 ---
 
 <div align="center">
-Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-Rekonstruktion für autonome Flugsysteme**
+Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-Rekonstruktion für autonome Flugsysteme
 
 Erfinder / Konzepturheber: Christian Pohl (`ifvg-systems`)
 Dokumenttyp: Technology Briefing & Executive Teaser
