@@ -42,10 +42,6 @@ Unter massivem Störbeschuss (vertikales Höhen-Spoofing, 6-Hz-Oszillationen, GN
 
 ---
 
-## Telemetrie-Auswertung & Prüfbericht
+<img width="1408" height="768" alt="1000171615" src="https://github.com/user-attachments/assets/aba13540-4852-45e4-9d79-b77ea9328b2b" />
 
-![IFVG v2.0 A/B-Telemetrieauswertung](telemetrie-v2.png)
 
-* **[Technischen Prüfbericht als PDF öffnen](pruefbericht-v2.pdf)**
-
-* 
