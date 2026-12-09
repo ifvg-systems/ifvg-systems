@@ -1,10 +1,17 @@
 # 🛡️ IFVG v1.0 – Inline Flight Validation Gate  
-<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /> 
+<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />  
 
-**Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-Rekonstruktion für autonome Flugsysteme**
+---
 
-* **Erfinder / Konzepturheber:** Christian Pohl (`ifvg-systems`)
-* **Dokumenttyp:** Technology Briefing & Executive Teaser
+<div align="center">
+Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-Rekonstruktion für autonome Flugsysteme**
+
+Erfinder / Konzepturheber: Christian Pohl (`ifvg-systems`)
+Dokumenttyp: Technology Briefing & Executive Teaser
+
+  [Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+
+</div>
 
 ---
 
