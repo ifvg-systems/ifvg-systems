@@ -8,6 +8,9 @@
 > **Missionsdauer:** 210,1 s (1.915 Takte) unter kombiniertem 3D-EW-Mischbeschuss (W1–W6)  
 > **Schutzstatus:** Black-Box-Telemetriedokumentation (DPMA-Anmeldung anhängig)
 
+[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/78e2b878a286c6e62b11efc15e81f86584f273b8/v2/IFVG_v2.0_A_B_Validierung_Technischer_Pruefbericht.pdf) 
+
+
 [Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
 
 ---
