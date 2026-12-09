@@ -8,7 +8,8 @@
   <b>Deterministische Laufzeit-Validierung, Anti-Spoofing-Navigation und autonome Orbit-Korrektur für Satellitensysteme</b><br><br>
   <img src="https://shields.io" alt="Version">
   <img src="https://shields.io" alt="Domain">
-  <img src="https://shields.io" alt="Status"><br><br>
+  <img src="https://shields.io" alt="Status"><br><br> 
+  
   <a href="../README.md"><b>⬅️ Zurück zur Hauptübersicht</b></a>
 </p>
 
@@ -17,8 +18,10 @@
 > 🛠️ **Status: In Vorbereitung / Architekturspezifikation**  
 > **IFVG v5.0** überträgt die deterministische Inline-Validierungsarchitektur aus der Luftfahrt auf **autonome Satelliten- und Raumfahrtsysteme**. Validierungsdaten und Orbit-Simulationen folgen im Anschluss an die Testläufe zu **IFVG v4.0**.
 
+
 <p align="center">
-  <img src="../media/v5_teaser.png" alt="IFVG v5.0 Orbital Resilience Concept" width="700"><br>
+  <img src="../media/v5_teaser.png" alt="IFVG v5.0 Orbital Resilience Concept" width="700"><br> 
+  
   <i>Konzept-Visualisierung: Autonomes Ausweichmanöver gegen boden- und weltraumgestütztes GNSS-Spoofing &amp; Jamming.</i>
 </p>
 
