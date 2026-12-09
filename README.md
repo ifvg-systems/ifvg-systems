@@ -36,7 +36,7 @@ Multi-drone swarm coordination, corridor integrity monitoring, and prioritized t
 📍   **[IFVG v4.0 | Object Guard Swarm](https://github.com/traegerton-ai/UCOP-Framework)** 
 High-dynamic counter-UAS and autonomous drone interception governance. 
 
-🛰️ [IFVG v5.0 | Orbital GNC Governance]()** 
+🛰️ [IFVG v5.0 | Orbital GNC Governance](HTTPS://)  
 Transfer of the 23.9 KB deterministic kernel to satellite constellations for GNSS spoofing immunity, propellant-optimized collision avoidance, and autonomous orbit recovery with 0 g hardware overhead.
 
 ---  
