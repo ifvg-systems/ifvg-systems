@@ -1,6 +1,6 @@
 # IFVG v2.0 – 3D-EW-Resilienz, Signatursteuerung & Evasive Governance
 
-<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/3746d5f1-c697-4b0a-9839-44e19180f946" />  
+<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
 
 ---
 
