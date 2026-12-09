@@ -4,7 +4,6 @@
 
 *<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware</div>*
 
-[Technology Executive Summary]
 ---  
 
 ## ⚙️ Core Architecture
@@ -14,7 +13,13 @@ The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive determin
 * **Hardware & Model Agnostic:** Compatible with standard flight stacks (e.g., ArduPilot SITL / hardware).
 * **Deterministic 7-Layer Pipeline:** Real-time anomaly filtering (Local Consistency Violations / LCV) and trajectory reconstruction.
 * **Black-Box Verified:** Proven resilience under combined 3D electronic warfare (EW), spoofing, jamming, and oscillatory interference.
+
+<div align="center">
   
+[Technology Executive Summary](https://github.com/ifvg-systems/ifvg-systems/blob/0c5a362be610e8e116400a844ed1e977f80e79c8/IFVG_Executive_Technology_Brief_v3.pdf) 
+
+</div>
+
 ---  
 
 ## 🚀 System Evolution & Product Line (v1.0 – v4.0)
