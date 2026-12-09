@@ -18,13 +18,13 @@ The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive determin
 
 ## 🚀 System Evolution & Product Line (v1.0 – v4.0)
 
-✅ *   **[IFVG v1.0 | 3D-EW-Resilience](v1/ifvg_v1.md)**  
+✅    **[IFVG v1.0 | 3D-EW-Resilience](v1/ifvg_v1.md)**  
 Baseline stabilization and protection against GNSS jamming, signal interference, and impulse disruptions
 
-✅ *   **[IFVG v2.0 |  EW Resilience & Adaptive Signature & Camouflage Control](v2/ifvg_v2.md)**  
+✅    **[IFVG v2.0 |  EW Resilience & Adaptive Signature & Camouflage Control](v2/ifvg_v2.md)**  
 Full 3D spoofing/jamming immunity, kinematic evasive maneuvers (Level 3), and adaptive emission control (**EMCON** signature suppression)
   
-✅ *   **[IFVG v3.0 | SAR-Swarm](v3/ifvg_v3.md)**  
+✅    **[IFVG v3.0 | SAR-Swarm](v3/ifvg_v3.md)**  
 Multi-drone swarm coordination, corridor integrity monitoring, and prioritized target alert transmission under active interference.
 
 📍*   **[IFVG v4.0 | Object Guard Swarm](https://github.com/traegerton-ai/UCOP-Framework)**  
