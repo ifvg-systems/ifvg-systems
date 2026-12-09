@@ -16,7 +16,7 @@ The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive determin
 
 <div align="center">
   
-[Technology Executive Summary](https://github.com/ifvg-systems/ifvg-systems/blob/0c5a362be610e8e116400a844ed1e977f80e79c8/IFVG_Executive_Technology_Brief_v3.pdf) 
+[IFVG - Technical Summary](https://github.com/ifvg-systems/ifvg-systems/blob/0c5a362be610e8e116400a844ed1e977f80e79c8/IFVG_Executive_Technology_Brief_v3.pdf) 
 
 </div>
 
