@@ -1,6 +1,6 @@
 # IFVG v3.0 – Search & Rescue
 
-<img width="1221" height="481" alt="1000173616" src="https://github.com/user-attachments/assets/d9fdff7e-1846-44e4-a537-71b58a1e3c0a" /> 
+<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
 
 ---
 
