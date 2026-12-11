@@ -3,9 +3,10 @@
 <p align="center">
   <img width="1221" height="481" alt="IFVG Logo" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /><br><br>
   <b>Deterministic Perimeter Governance, 3D-Tetrahedron Interception & Multi-Lock Neutralization</b><br><br>
-  <img src="https://shields.io" alt="Version">
-  <img src="https://shields.io" alt="Status">
-  <img src="https://shields.io" alt="Swarm"><br><br>
+    <code>🛡️ VERSION: v4.0 VALIDATED</code> &nbsp;
+  <code>✅ STATUS: TRL 4 PASSED (100%)</code> &nbsp;
+  <code>🚁 SWARM: 4 GUARDS + 1 INTRUDER</code><br><br>
+  <br><br>
   <a href="../README.md"><b>⬅️ Back to Main Overview</b></a> &nbsp;|&nbsp;
   <a href="../media/videos.md#ifvg-v40"><b>🎥 Mission Planner Videos</b></a>
 </p>
