@@ -23,13 +23,8 @@
 </div>
 
 ---
-
-> 🛠️ **Status: In Vorbereitung / Architekturspezifikation**  
-> **IFVG v5.0** überträgt die deterministische Inline-Validierungsarchitektur aus der Luftfahrt auf **autonome Satelliten- und Raumfahrtsysteme**. Validierungsdaten und Orbit-Simulationen folgen im Anschluss an die Testläufe zu **IFVG v4.0**.
-
----
   
-  <i>Konzept-Visualisierung: Autonomes Ausweichmanöver gegen boden- und weltraumgestütztes GNSS-Spoofing &amp; Jamming.</i>
+  <i>Aufgabe: Autonomes Ausweichmanöver gegen weltraumgestütztes GNSS-Spoofing &amp; Jamming.</i>
 </p>
 
 ### Geplante Kernfunktionen für den Orbit-Einsatz
