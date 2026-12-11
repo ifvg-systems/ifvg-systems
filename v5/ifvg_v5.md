@@ -10,9 +10,15 @@
   <img src="https://shields.io" alt="Domain">
   <img src="https://shields.io" alt="Status"><br><br> 
   
-  <a href="../README.md"><b>⬅️ Zurück zur Hauptübersicht</b></a>
-</p>
+  <br>
+  <div align="center">  
 
+[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/0fa041cbf370830bd5bef0c610f6f6c4584ba0e8/v4/IFVG_v4_0_Object_Guard_Swarm_Validation_Report_EN.pdf) 
+
+
+[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+
+</div>
 ---
 
 > 🛠️ **Status: In Vorbereitung / Architekturspezifikation**  
