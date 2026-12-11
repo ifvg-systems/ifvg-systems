@@ -1,4 +1,4 @@
-# 🚀 IFVG v5.0 – Next-Gen Swarm Governance
+# 🚀 IFVG v5.0 – Next-Gen ORBIT Governance
 
 <p align="center">
   <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
