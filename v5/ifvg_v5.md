@@ -32,7 +32,7 @@
 
 <div align="center">
   
-[IFVG v5.0](v5/IFVG_v5_0_Validation_Report_EN.pdf)
+[A/B Mission Balance & Telemetry Comparison (LEO 550 km](v5/IFVG_v5_0_Validation_Report_EN.pdf)
 
 </div>
 
