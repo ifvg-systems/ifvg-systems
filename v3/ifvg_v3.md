@@ -4,44 +4,44 @@
 
 ---
 
-> **Architektur-Status:** Fertiggestellt & validiert (210,1 s / 2.102 Takte @ 10 Hz)  
-> **Hardware-Readiness:** Bereit für die Adaption auf reale Schwarm-Plattformen  
-> **Schutzstatus:** DPMA-Anmeldung anhängig | Black-Box-Telemetrieauswertung
+> **Architecture Status:** Completed & Validated (210.1 s / 2,102 Ticks @ 10 Hz)  
+> **Hardware Readiness:** Ready for adaptation onto real-world swarm platforms  
+> **IP Protection Status:** DPMA Patent Application Pending | Black-Box Telemetry Evaluation
 
 ---
 
 <div align="center">  
 
-[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/b2372838cf410bc4e1b41fe87fce104a0014cee5/v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf) 
+[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/b2372838cf410bc4e1b41fe87fce104a0014cee5/v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf) 
 
 
-[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+[Back to Main Overview](https://github.com/ifvg-systems)
 
 </div>
 
 ---
 
-## 1. Missionsübersicht & Szenario
+## 1. Mission Overview & Scenario
 
-In der Ausbaustufe **IFVG v3.0** koordiniert die Inline-Governance-Architektur einen dreiteiligen Drohnenschwarm in Suchkorridoren (`-30 m`, `0 m`, `+30 m`) unter elektronischer Kriegsführung. Während Drohne 1 und Drohne 3 im Nominalbetrieb operierten, wurde Drohne 2 wiederholt sechs Störszenarien (**W1 bis W6**: 3D-Spoof-Jump, 3D-Oszillation, 3D-Jam+Drift, 3D-Soft-Spoof und 3D-BLITZ) ausgesetzt.
+In the **IFVG v3.0** expansion stage, the inline governance architecture coordinates a three-drone Search & Rescue (SAR) swarm operating across parallel search corridors (`-30 m`, `0 m`, `+30 m`) under active electronic warfare. While Drone 1 and Drone 3 operated in nominal corridor conditions, Drone 2 was repeatedly subjected to six cyclical interference scenarios (**W1 through W6**: 3D-Spoof-Jump, 3D-Oscillation, 3D-Jam+Drift, 3D-Soft-Spoof, and 3D-BLITZ).
 
 ---
 
-## 2. Validierte Kernkennzahlen (KPI-Bilanz)
+## 2. Validated Core Metrics (KPI Balance)
 
-| Bilanz-Kennzahl | Messwert / Ergebnis | Technische Bewertung (IFVG v3.0) |
+| Balance Metric | Measured Value / Result | Technical Assessment (IFVG v3.0) |
 | :--- | :--- | :--- |
-| **Maximale XY-Ablage (Drohne 2)** | **0,1 m** (Ende: **0,1 m**) | Keine horizontale Abdrift trotz massivem Spoofing |
-| **Maximale Höhenablage (Drohne 2)** | **1,8 m** (Dive auf 33,2 m) | Resultat des gewollten `EXT_CORRIDOR_DIVE` |
-| **Endhöhe (Drohne 2)** | **35,0 m** (Soll: 35,0 m) | **0,0 m Restfehler** nach Rückkehr auf Sollhöhe |
-| **Minimaler Schwarmabstand** | **29,01 m** | Kollisionsfreie Formation (`SID_dist / KOD`) |
-| **Gemeldete SAR-Funde** | **1 Fund** (`t = 65,0–66,5 s`) | Priorisierte Meldung durch Drohne 1 (`SAR_ALERT_TX`) |
-| **EMCON-Funkstille (Drohne 2)** | **85,2 %** (1.791 Takte) | Adaptive Signaturunterdrückung (STG Schicht 27) |
-| **Gate-Schaltbilanz (2.102 Takte)** | **1.685 Intervene** (80,2 %) \| **417 Pass** | 662 LCV-Detektionen \| 288 deterministische Resets |
+| **Max. XY Deviation (Drone 2)** | **0.1 m** (Final: **0.1 m**) | Zero horizontal drift despite massive spoofing |
+| **Max. Altitude Deviation (Drone 2)** | **1.8 m** (Dive to 33.2 m) | Result of the intentional `EXT_CORRIDOR_DIVE` |
+| **Final Altitude (Drone 2)** | **35.0 m** (Target: 35.0 m) | **0.0 m residual error** after returning to target altitude |
+| **Minimum Swarm Separation** | **29.01 m** | Collision-free formation (`SID_dist / KOD`) |
+| **Reported SAR Detections** | **1 Detection** (`t = 65.0–66.5 s`) | Prioritized alert transmission by Drone 1 (`SAR_ALERT_TX`) |
+| **EMCON Radio Silence (Drone 2)** | **85.2 %** (1,791 Ticks) | Adaptive signature suppression (STG Layer 27) |
+| **Gate Switching Balance (2,102 Ticks)** | **1,685 Intervene** (80.2 %) \| **417 Pass** | 662 LCV detections \| 288 deterministic resets |
 
 ---
 
-## 3. Dokumentation & Prüfbericht
+## 3. Documentation & Test Report
 
-* **[Missionsbilanz & Telemetrie-Auswertung (IFVG v3.0 SAR-Schwarm) – PDF öffnen](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/339fd76bd6f8137950f805ab8d08208dfdbd5a16/ifvg_v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf)**
-
+* **[Mission Balance & Telemetry Evaluation (IFVG v3.0 SAR Swarm) – Open PDF](https://github.com/ifvg-systems/Inline-Flight-Validation-Gate-IFVG-/blob/339fd76bd6f8137950f805ab8d08208dfdbd5a16/ifvg_v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf)**
+  
