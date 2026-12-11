@@ -36,7 +36,7 @@ Multi-drone swarm coordination, corridor integrity monitoring, and prioritized t
 ✅ **[IFVG v4.0 | Object Guard Swarm](v4/ifvg_v4.md)**  
 Autonomous 4-drone counter-UAS interception governance (tetrahedron formation) and active perimeter defense under simultaneous 3D electronic warfare.
 
-🛰️ **[IFVG v5.0 | Orbital GNC Governance](HTTPS://)**  
+✅ **[IFVG v5.0 | Orbital GNC Governance](v5/ifvg_v5.md)**  
 Transfer of the 23.9 KB deterministic kernel to satellite constellations for GNSS spoofing immunity, propellant-optimized collision avoidance, and autonomous orbit recovery with 0 g hardware overhead.
 
 ---  
