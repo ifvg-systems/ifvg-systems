@@ -1,31 +1,45 @@
-# 🎯 IFVG v4.0 – Objektschutz & Kaskaden-Abfang (4-UAS Swarm)
+# 🛡️ IFVG v4.0 – Object Guard & Counter-UAS Interception (4-UAS Swarm)
 
 <p align="center">
-  <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />  <br><br> 
-  
-  <b>Deterministische Perimeter-Governance, Doppler-Vektor-Extraktion und gestaffelte 4-Drohnen-Abfangkaskade</b><br><br>
+  <img width="1221" height="481" alt="IFVG Logo" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /><br><br>
+  <b>Deterministic Perimeter Governance, 3D-Tetrahedron Interception & Multi-Lock Neutralization</b><br><br>
   <img src="https://shields.io" alt="Version">
   <img src="https://shields.io" alt="Status">
-  <img src="https://shields.io" alt="Schwarm"><br><br>
-  <a href="../README.md"><b>⬅️ Zurück zur Hauptübersicht</b></a> &nbsp;|&nbsp;
+  <img src="https://shields.io" alt="Swarm"><br><br>
+  <a href="../README.md"><b>⬅️ Back to Main Overview</b></a> &nbsp;|&nbsp;
   <a href="../media/videos.md#ifvg-v40"><b>🎥 Mission Planner Videos</b></a>
 </p>
 
 ---
 
-> ⏳ **Validierungsstatus: Aktuell im 3D-Simulationstest (ArduPilot SITL)**  
-> Die Kernarchitektur für **IFVG v4.0** befindet sich derzeit in der finalen Telemetrie-Auswertung. Die vollständige Missionsbilanz, das A/B-Prüfgutachten sowie die Mission-Planner-Flugvideos werden in Kürze an dieser Stelle veröffentlicht.
+> ✅ **Validation Status: 100% Passed in 5-Instance 3D-SITL Benchmark (ArduPilot)**  
+> **IFVG v4.0** has been fully validated in a 5-instance 3D simulation (**4 Guard UAS `SysID 1–4` + 1 Hostile Intruder `SysID 5`**) under active 3D spoofing, 6 Hz oscillations, and jamming. The protected asset remained completely unharmed with **0 perimeter breaches**.
 
-### Geplanter Funktionsumfang & Validierungsschwerpunkte
+### 📊 Validated 3D-SITL Benchmark Results (v4.0)
 
-* **3D-Perimeterschutz (Zone Governance):** Kontinuierliche Überwachung eines definierten Schutzraums durch einen 4-Drohnen-Verband mit fester Formations- und Abstands-Integrität.
-* **Doppler- & Telemetrie-Vektor-Extraktion:** Echtzeit-Erfassung eindringender Objekte inklusive Geschwindigkeits-, Winkel- und Höhenberechnung ohne spekulative Black-Box-KI.
-* **Geometrische Abfangwinkel-Zuweisung:** Deterministische Auswahl derjenigen Drohne im Schwarm, die in Echtzeit den geometrisch günstigsten Schnittwinkel zum Angreifer aufweist.
-* **4-stufige Kaskaden-Übergabe (Cascaded Intercept Handover):** Ausfallsichere Staffel-Logik – weicht ein Angreifer einem Abfangversuch aus, übernimmt verzögerungsfrei die nächste Drohne in der Kaskade, bis das Ziel abgefangen ist.
+| Metric / KPI | Validated Result | Threshold / Benchmark |
+| :--- | :--- | :--- |
+| **Asset Protection Rate** | **100 %** (`0` breaches) | Inner Veto Radius `R_veto = 15.0 m` |
+| **Closest Intruder Approach** | **72.2 m** | Intercepted **57.2 m** outside Veto Zone |
+| **Time to Neutralization** | **t = 31.7 s** | Verified Multi-Lock (`TARGET_NEUTRALIZED`) |
+| **EMCON Radio Silence** | **86.7 %** | Deterministic RF silence during EW cycles |
+| **Hardware & Kernel Footprint** | **0 g / 23.9 KB** | Model- & hardware-agnostic (`10 Hz` loop) |
+
+---
+
+### ⚙️ Core Architecture & 4-Drone Tetrahedron Governance
+
+* **Immutable Asset Anchor & Veto Perimeter (`P_asset` & `R_veto`):** Enforces a non-negotiable inner protection zone (`15.0 m` hard veto radius) around high-value static or mobile assets (`P_asset = (150, 0)`), overriding any corrupted guidance commands.
+* **Decentralized 4-Drone Tetrahedron Role Assignment (`GUARD_ROLE`):** Eliminates single-point-of-failure dependency by assigning deterministic 3D interception vectors across four coordinated UAVs:
+  * **`FRONT_BLOCKER` (`SysID 1`):** Frontal trajectory interception along the primary approach vector.
+  * **`FLANK_LEFT` (`SysID 2`):** Lateral port containment to block evasive horizontal breakouts.
+  * **`FLANK_RIGHT` (`SysID 3`):** Lateral starboard containment for symmetric 3D encirclement.
+  * **`Z_DOWNWASH_GUARD` (`SysID 4`):** Upper altitude cap (`+Z` vertical dominance) preventing climb-outs and applying aerodynamic downwash pressure.
+* **Predictive Vector Interception & Multi-Lock (`TARGET_NEUTRALIZED`):** Combines real-time relative distance (`INTRUDER_REL_DIST`) and time-to-impact (`PTI`) to close the 3D tetrahedron around the intruder under active electronic warfare (`LCV` + `REC` active).
+* **Ordered Post-Neutralization Return:** Upon target neutralization (`t = 31.7 s`), all four interceptors deterministically return to their nominal patrol perimeter (`R_patrol = 55.0 m`) without oscillation or collision.
 
 ---
 
 <p align="center">
-  <sub>Vertrauliche Vorab-Dokumentation (DPMA-Anmeldung anhängig) | Erfinder: Christian Pohl (<code>ifvg-systems</code>)</sub>
+  <sub>DPMA Patent Pending (DE 10 2026 001 953.2 / DE 10 2026 005 602.0) | Inventor & System Architect: Christian Pohl (<code>ifvg-systems</code>)</sub>
 </p>
-
