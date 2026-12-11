@@ -27,7 +27,7 @@
   <i>Aufgabe: Autonomes Ausweichmanöver gegen weltraumgestütztes GNSS-Spoofing &amp; Jamming.</i>
 </p>
 
-### Geplante Kernfunktionen für den Orbit-Einsatz
+### Kernfunktionen für den Orbit-Einsatz
 
 * **Unveränderliche Orbit-Referenz-Verankerung:** Absicherung der nominellen Bahnelemente gegen manipulierte Telemetrie-Uplinks und GNSS-Spoofing.
 * **Treibstoff-optimierte Observation (Delta-v-Schutz):** Striktes Herausfiltern von Sensorrauschen und kosmischen Störimpulsen ohne unnötige Triebwerkszündungen.
