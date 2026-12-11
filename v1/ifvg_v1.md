@@ -4,70 +4,70 @@
 ---
 
 <div align="center">
-Deterministische Laufzeit-Validierung, Oszillations-Begrenzung und Koordinaten-Rekonstruktion für autonome Flugsysteme
+Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Reconstruction for Autonomous Flight Systems
 
-Erfinder / Konzepturheber: Christian Pohl (`ifvg-systems`)
-Dokumenttyp: Technology Briefing & Executive Teaser
+Inventor / Concept Originator: Christian Pohl (`ifvg-systems`)
+Document Type: Technology Briefing & Executive Teaser
 
-[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf) 
+[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf) 
 
 
-  [Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+  [Back to Main Overview](https://github.com/ifvg-systems)
 
 </div>
 
 ---
 
-## 1. Die Herausforderung in der autonomen Flugsteuerung
+## 1. The Challenge in Autonomous Flight Control
 
-Moderne autonome Flugsysteme (UAVs) und KI-gestützte Flugsteuerungen stehen unter realen Einsatzbedingungen vor drei kritischen Sicherheitsrisiken:
+Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face three critical safety risks under real-world operational conditions:
 
-* **GNSS-Verlust, Jamming & Spoofing:** Manipulierte oder ausfallende Navigationssignale führen zu schleichender Drift oder plötzlichen Positions-Sprüngen.
-* **Regelkreis-Oszillationen:** Bei widersprüchlichen Sensordaten geraten adaptive Flugsteuerungen häufig in destruktive Autokorrektur-Schleifen, die das System destabilisieren.
-* **Eingriffs-Dilemma (Over-Intervention vs. Systemversagen):** Klassische Sicherheits-Wrapper greifen entweder zu früh ein (und stören normale Flugmanöver bei harmlosem Sensorrauschen) oder zu spät, wenn die Zielführung bereits unumkehrbar gescheitert ist.
+* **GNSS Loss, Jamming & Spoofing:** Manipulated or failing navigation signals lead to gradual drift or sudden positional jumps.
+* **Control Loop Oscillations:** When exposed to conflicting sensor data, adaptive flight controllers frequently enter destructive auto-correction loops that destabilize the airframe.
+* **Intervention Dilemma (Over-Intervention vs. System Failure):** Conventional safety wrappers either intervene too early (disrupting normal flight maneuvers during harmless sensor noise) or too late, once guidance failure has already become irreversible.
 
 ---
 
-## 2. Die Lösung: Inline Flight Validation Gate (IFVG v1.0)
+## 2. The Solution: Inline Flight Validation Gate (IFVG v1.0)
 
-**IFVG v1.0** ist eine deterministische, vollständig modellagnostische Inline-Validierungsschicht, die direkt zwischen der Befehlsgenerierung der autonomen Flugsteuerung und der Aktuator-Ausgabe operiert:
+**IFVG v1.0** is a deterministic, completely model-agnostic inline validation layer operating directly between autonomous flight control command generation and physical actuator output:
 
 ```text
 ┌────────────────────┐      ┌────────────────────┐      ┌────────────────────┐
-│ Befehlsgenerierung │ ───▶ │     IFVG v1.0      │ ───▶ │  Aktuator-Output   │
+│ Command Generation │ ───▶ │     IFVG v1.0      │ ───▶ │  Actuator Output   │
 └────────────────────┘      └────────────────────┘      └────────────────────┘
 ```
 
-IFVG verändert das bestehende Flugsteuerungsmodell nicht, sondern überwacht und validiert dessen Ausgaben in Echtzeit anhand von **vier Kernprinzipien**:
+IFVG does not alter the underlying flight control model; instead, it monitors and validates its outputs in real time based on **four core principles**:
 
-### 🔒 Unveränderliche Referenz-Verankerung
-Beim Missionsstart hinterlegt IFVG die gültigen Zielkoordinaten als geschützten Referenzanker.
+### 🔒 Immutable Reference Anchoring
+At mission start, IFVG locks in the valid target coordinates as a protected reference anchor.
 
-### 👁️ Stringente Observation statt unnötiger Eingriffe
-Sensorabweichungen (z. B. kurzes Rauschen oder tolerierbare Drift), welche die mathematische Erreichbarkeit des Ziels nicht gefährden, werden kontinuierlich observiert, ohne den Flugregler zu bevormunden.
+### 👁️ Stringent Observation Instead of Unnecessary Intervention
+Sensor deviations (such as brief noise or tolerable drift) that do not mathematically jeopardize target reachability are continuously observed without overriding the flight controller.
 
-### 🛑 Deterministisches Brechen von Oszillationsschleifen
-Gerät die Flugsteuerung durch gestörte Sensordaten in eine wiederkehrende Autokorrektur-Schleife, erkennt IFVG das Muster, zählt die Korrekturversuche und unterbricht die Schleife nach einem definierten Schwellenwert kontrolliert.
+### 🛑 Deterministic Breaking of Oscillation Loops
+If corrupted sensor data forces the flight controller into a recurring auto-correction loop, IFVG detects the pattern, counts the correction attempts, and cleanly interrupts the loop once a defined threshold is reached.
 
-### 🧭 Präzise Intervention durch Koordinaten-Rekonstruktion
-Ausschließlich dann, wenn ohne Eingriff ein Scheitern der Zielführung mathematisch unausweichlich wird, rekonstruiert IFVG auf Basis kontinuierlicher Sensordaten und der hinterlegten Start-Ziel-Referenz valide Führungs-Koordinaten und stellt den Zielanflug sicher.
+### 🧭 Precision Intervention via Coordinate Reconstruction
+Exclusively when guidance failure becomes mathematically unavoidable without intervention, IFVG reconstructs valid guidance coordinates based on continuous sensor telemetry and the locked start-target reference, ensuring safe arrival at the target.
 
 ---
 
-## 3. Strategischer Mehrwert für Systemhersteller & Integratoren
+## 3. Strategic Value for System Manufacturers & Integrators
 
-| Vorteil | Beschreibung |
+| Advantage | Description |
 | :--- | :--- |
-| **100 % Modellagnostisch & Nachrüstbar** | Kompatibel mit bestehenden Autopiloten, klassischen Regelkreisen und KI-basierten Flugsteuerungen ohne Eingriff in deren Trainings- oder Modellkern. |
-| **Deterministisch & Auditierbar** | Keine Black-Box-KI im Sicherheits-Gate – jede Prüf- und Freigabeentscheidung ist mathematisch reproduzierbar und vollständig protokollierbar (ideal für Luftfahrt-Zertifizierungen und sicherheitskritische Anwendungen). |
-| **Laufzeit-validiert** | Die zugrunde liegende modulare Governance-Architektur sowie die IFVG-Pipeline sind als lauffähige Referenz-Implementierung validiert. |
+| **100 % Model-Agnostic & Retrofittable** | Compatible with existing autopilots, classical control loops, and AI-based flight controllers without modifying their training weights or core model logic. |
+| **Deterministic & Auditable** | Zero black-box AI inside the safety gate—every validation and release decision is mathematically reproducible and fully loggable (ideal for aviation certification and mission-critical deployments). |
+| **Runtime-Validated** | The underlying modular governance architecture and the IFVG pipeline are validated as an executable reference implementation. |
 
 ---
 
-## 4. Vertraulichkeit & Weiterführende Unterlagen (NDA-Hinweis)
+## 4. Confidentiality & Further Documentation (NDA Notice)
 
-> ⚠️ **Rechtlicher Hinweis & IP-Schutz**  
-> Dieses Dokument dient ausschließlich der unverbindlichen Erstinformation. Alle darin beschriebenen Konzepte, Verfahren und Systemarchitekturen sind Gegenstand laufender Patentanmeldungen beim **Deutschen Patent- und Markenamt (DPMA)**.
+> ⚠️ **Legal Notice & IP Protection**  
+> This document is provided strictly for non-binding preliminary information. All concepts, methods, and system architectures described herein are the subject of pending patent applications at the **German Patent and Trade Mark Office (DPMA)**.
 
-Tiefergehende technische Einblicke — insbesondere die vollständige Layer-Architektur, mathematische Metriken, Schwellenwert-Modelle sowie Laufzeit-Validierungsdaten und Simulationsergebnisse — werden ausschließlich nach Abschluss einer strikten, beidseitigen **Geheimhaltungsvereinbarung (NDA)** offengelegt.
+In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**.
 
