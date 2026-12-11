@@ -2,40 +2,50 @@
 
 <p align="center">
   <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
-
-<b>Deterministische Laufzeit-Validierung, Anti-Spoofing-Navigation und autonome Orbit-Korrektur für Satellitensysteme
-
----
-
-  <code>🛡️ VERSION: v5.0 VALIDATED</code> &nbsp;
-  <code>✅ STATUS: TRL 4 PASSED (100%)</code> &nbsp;
-  <code>🛸 (LEO 550 km)</code>
-
-  ---
-  
-<div align="center">  
-
-[A/B Mission Balance & Telemetry Comparison (LEO 550 km](IFVG_v5_0_Validation_Report_EN.pdf)
-
-
-[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
-
-</div>
-
----
-  
-  <i>Aufgabe: Autonomes Ausweichmanöver gegen weltraumgestütztes GNSS-Spoofing &amp; Jamming.</i>
+  <br>
+  <b>Deterministic Runtime Validation, Anti-Spoofing Navigation, and Autonomous Orbit Recovery for Satellite Systems</b>
 </p>
-
-### Kernfunktionen für den Orbit-Einsatz
-
-* **Unveränderliche Orbit-Referenz-Verankerung:** Absicherung der nominellen Bahnelemente gegen manipulierte Telemetrie-Uplinks und GNSS-Spoofing.
-* **Treibstoff-optimierte Observation (Delta-v-Schutz):** Striktes Herausfiltern von Sensorrauschen und kosmischen Störimpulsen ohne unnötige Triebwerkszündungen.
-* **Deterministische Ausweich- & Bahnkorrektur:** Automatisierte Einleitung präziser Schubmanöver bei drohendem Orbit-Verlust oder manipulierten Sinkflug-Vektoren, sobald ein Eingriff mathematisch zwingend erforderlich ist.
-* **100 % Auditierbare On-Board-Governance:** Vollständig reproduzierbare Entscheidungslogik ohne Black-Box-KI für missionskritische Raumfahrt- und Satellitenplattformen.
 
 ---
 
 <p align="center">
-  <sub>Vertrauliche Vorab-Dokumentation (DPMA-Anmeldung anhängig) | Erfinder: Christian Pohl (<code>ifvg-systems</code>)</sub>
+  <code>🛡️ VERSION: v5.0 VALIDATED</code> &nbsp;
+  <code>✅ STATUS: TRL 4 PASSED (100%)</code> &nbsp;
+  <code>🛸 LEO 550 km (7.58 km/s)</code> &nbsp;
+  <code>💾 KERNEL: 23.9 KB / 0 g</code>
+</p>
+
+---
+
+<div align="center">  
+
+[📄 A/B Mission Balance & Telemetry Comparison (LEO 550 km)](IFVG_v5_0_Validation_Report_EN.pdf)
+
+[⬅️ Back to Main Overview](https://github.com/ifvg-systems)
+
+</div>
+
+---
+
+<p align="center">
+  <i>Mission Objective: Autonomous orbit preservation, multi-vector EW immunity, and propellant-minimal debris conjunction evasion in Low Earth Orbit.</i>
+</p>
+
+### Core Capabilities for Orbital Deployment
+
+* **Immutable TLE Orbit Reference Anchoring:** Protects nominal orbital elements (550.0 km altitude, 53° inclination) against spoofed GNSS navigation updates and corrupted telemetry uplinks, achieving a **0.0 m final altitude error**.
+* **Propellant-Minimal Governance (Delta-V Protection):** Filters out sensor noise, reaction-wheel (RW) oscillations, and star-tracker drift without false thruster firings—blocking **1,800 corrupted guidance ticks** (`0.0 m/s` spoof burn) and preserving **98.9 %** of the Delta-V budget (`118.64 / 120.0 m/s` remaining vs. complete baseline de-orbit at `t = 176.0 s`).
+* **Deterministic Debris Conjunction Avoidance:** Executes a fuel-minimal `+2.24 km` radial raise (`1.36 m/s` Delta-V) during a space-debris conjunction event at `t = 2,700 s`, maintaining a **2,386.8 m safe miss distance** (well above the `1,000.0 m` veto threshold) before returning precisely to the nominal TLE anchor.
+* **Adaptive RF-EMCON Stealth & 100 % Auditability:** Maintains **83.3 % deterministic RF-EMCON radio silence** (including a `30 s` cooldown hysteresis) with fully reproducible, black-box-free decision logic for mission-critical space and constellation platforms.
+
+---
+
+### IFVG v5.0 – Deterministic Orbital GNC & Constellation Governance (LEO 550 km)
+
+Scaling the exact same **23.9 KB** governance architecture (`0 g` hardware overhead) into Low Earth Orbit (`550.0 km` nominal altitude, `7.58 km/s` orbital velocity, `53°` inclination, `90-minute` full orbital period across `5,401 ticks`), IFVG v5.0 was evaluated in a full A/B simulation against orbital GNSS spoofing, reaction-wheel (RW) oscillations, star-tracker drift, and an autonomous space-debris conjunction event at `t = 2,700 s`.
+
+---
+
+<p align="center">
+  <sub>Confidential Pre-Release Documentation (DPMA Patent Applications Pending) | Inventor &amp; Architect: Christian Pohl (<code>ifvg-systems</code>)</sub>
 </p>
