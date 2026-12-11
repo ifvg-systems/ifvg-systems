@@ -15,7 +15,7 @@
   
 <div align="center">  
 
-[Missionsbilanz & Telemetriedaten](v5/IFVG_v5_0_Validation_Report_EN.pdf)
+[A/B Mission Balance & Telemetry Comparison (LEO 550 km](IFVG_v5_0_Validation_Report_EN.pdf)
 
 
 [Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
@@ -26,14 +26,6 @@
 
 > 🛠️ **Status: In Vorbereitung / Architekturspezifikation**  
 > **IFVG v5.0** überträgt die deterministische Inline-Validierungsarchitektur aus der Luftfahrt auf **autonome Satelliten- und Raumfahrtsysteme**. Validierungsdaten und Orbit-Simulationen folgen im Anschluss an die Testläufe zu **IFVG v4.0**.
-
----
-
-<div align="center">
-  
-[A/B Mission Balance & Telemetry Comparison (LEO 550 km](IFVG_v5_0_Validation_Report_EN.pdf)
-
-</div>
 
 ---
   
