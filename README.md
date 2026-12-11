@@ -33,7 +33,7 @@ Full 3D spoofing/jamming immunity, kinematic evasive maneuvers (Level 3), and ad
 ✅ **[IFVG v3.0 | SAR-Swarm](v3/ifvg_v3.md)**  
 Multi-drone swarm coordination, corridor integrity monitoring, and prioritized target alert transmission under active interference.
 
-✅ **[IFVG v4.0 | Object Guard Swarm](https://github.com/ifvg-systems/ifvg-systems/blob/db704d49fc60a1a393e2466ed36e5b9a3ac28813/v4/ifvg_v4.md)**  
+✅ **[IFVG v4.0 | Object Guard Swarm](https://github.com/ifvg-systems/ifvg-systems/main/ifvg_v4.md)**  
 Autonomous 4-drone counter-UAS interception governance (tetrahedron formation) and active perimeter defense under simultaneous 3D electronic warfare.
 
 🛰️ **[IFVG v5.0 | Orbital GNC Governance](HTTPS://)**  
