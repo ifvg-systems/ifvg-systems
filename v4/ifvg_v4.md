@@ -7,9 +7,14 @@
   <code>✅ STATUS: TRL 4 PASSED (100%)</code> &nbsp;
   <code>🚁 SWARM: 4 GUARDS + 1 INTRUDER</code><br><br>
   <br><br>
-  <a href="../README.md"><b>⬅️ Back to Main Overview</b></a> &nbsp;|&nbsp;
-  <a href="../media/videos.md#ifvg-v40"><b>🎥 Mission Planner Videos</b></a>
-</p>
+  <div align="center">  
+
+[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/b2372838cf410bc4e1b41fe87fce104a0014cee5/v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf) 
+
+
+[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+
+</div>
 
 ---
 
