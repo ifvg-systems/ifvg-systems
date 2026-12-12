@@ -15,6 +15,8 @@
   <code>💾 KERNEL: 23.9 KB / 0 g</code>
 </p>
 
+<img width="1408" height="768" alt="1000172224" src="https://github.com/user-attachments/assets/f6951912-21c8-455a-b885-7075039d1292" />
+
 ---
 
 <div align="center">  
