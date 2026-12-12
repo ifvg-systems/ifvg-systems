@@ -64,6 +64,7 @@ It's not the inner workings that are controlled – but rather the parameters of
 * **Status:** Patent pending (DPMA) | Confidential telemetry documentation available upon request.
 * **Developer:** Christian Pohl (`ifvg-systems`)
 
+
 <!--
 **IFVG-SYSTEMS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
