@@ -1,13 +1,16 @@
-# 🛡️ IFVG v1.0 – Inline Flight Validation Gate  
-<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />  
+<div align="center">🛡️ IFVG v1.0 – Inline Flight Validation Gate</div>
 
----
+<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /> 
+
+--- 
 
 <div align="center">
 Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Reconstruction for Autonomous Flight Systems
 
 Inventor / Concept Originator: Christian Pohl (`ifvg-systems`)
 Document Type: Technology Briefing & Executive Teaser
+
+---
 
 [Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf) 
 
