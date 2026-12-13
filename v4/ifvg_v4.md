@@ -1,4 +1,4 @@
-# 🛡️ IFVG v4.0 – Object Guard & Counter-UAS Interception (4-UAS Swarm)
+<div align="Center">🛡️ IFVG v4.0 – Object Guard & Counter-UAS Interception (4-UAS Swarm)</div>
 
 <p align="center">
   <img width="1221" height="481" alt="IFVG Logo" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /><br><br>
