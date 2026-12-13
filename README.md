@@ -115,7 +115,15 @@ It's not the inner workings that are controlled – but rather the parameters of
 > ⚠️ **Legal Notice & IP Protection**  
 > This document is provided strictly for non-binding preliminary information. All concepts, methods, and system architectures described herein are the subject of pending patent applications at the **German Patent and Trade Mark Office (DPMA)**.
 
+---
+
 In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**.
+
+---
+
+<div align="Center">
+🔸📧 cjp-software@gmx.de
+</div>
 
 <!--
 **IFVG-SYSTEMS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
