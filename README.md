@@ -114,7 +114,7 @@ It's not the inner workings that are controlled – but rather the parameters of
 ## 📄 Confidentiality & Further Documentation (NDA Notice)
 
 > ⚠️ **Legal Notice & IP Protection**  
-> This document is provided strictly for non-binding preliminary information. All concepts, methods, and system architectures described herein are the subject of pending patent applications at the **German Patent and Trade Mark Office (DPMA)**.
+> This document is provided strictly for non-binding preliminary information. All concepts, methods, and system architectures described herein are the subject of pending patent applications at the **German Patent and Trade Mark Office DPMA Patent Pending (DE 10 2026 006 438.4)**.
 
 ---
 
