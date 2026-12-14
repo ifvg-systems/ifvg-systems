@@ -13,6 +13,9 @@ Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Recons
 
 ---
 
+<img width="1349" height="736" alt="1000175330" src="https://github.com/user-attachments/assets/9875b80b-d7bc-4e1c-a191-24769c6c4ff8" />
+
+
 [Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf)  
 [Back to Main Overview](https://github.com/ifvg-systems)
 
