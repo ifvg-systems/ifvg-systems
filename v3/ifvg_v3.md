@@ -11,6 +11,8 @@
 
 ---
 
+<img width="1344" height="756" alt="1000175328" src="https://github.com/user-attachments/assets/a2143af5-64e6-451b-a431-24569b4bf955" />
+
 <div align="center">  
 
 [Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/b2372838cf410bc4e1b41fe87fce104a0014cee5/v3/IFVG_v3.0_SAR_Schwarm_Bilanz_Auswertung%20(1).pdf) 
