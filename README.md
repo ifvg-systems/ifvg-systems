@@ -29,7 +29,7 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 <div align="center">
   
-***A Question: Why bolt 4 kg of extra hardware onto an airframe when 23.9 KB of deterministic software does the job? 🛠️⚖️***
+*A Question: Why bolt 4 kg of extra hardware onto an airframe when 23.9 KB of deterministic software does the job? 🛠️⚖️*
 
 </div>
 
