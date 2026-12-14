@@ -1,39 +1,28 @@
-<div align="center">🛡️ IFVG v1.0 – Inline Flight Validation Gate</div>
+<div align="center">🛡️ IFVG v1.0 – 2D Corridor Baseline & Spoofing Neutralization</div>
 
-<img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /> 
+<img width="1221" height="481" alt="IFVG Logo" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" /> 
 
 --- 
 
 <div align="center">
-Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Reconstruction for Autonomous Flight Systems
+Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Reconstruction for Single-UAS Flight Control
 
-Inventor / Concept Originator: Christian Pohl (`ifvg-systems`)
-Document Type: Technology Briefing & Executive Teaser
+**Sole Inventor & System Architect:** Christian Pohl (`ifvg-systems`)  
+**Validation Level:** TRL 4 Verified (ArduPilot SITL @ 10 Hz, A/B Runs)  
+**IP Status:** DPMA Patent Pending (`DE 10 2026 001 953.2`)
 
 ---
 
-[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf) 
-
-
-  [Back to Main Overview](https://github.com/ifvg-systems)
+[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/66624df471fa83d9dd2d3ac64902de525d4c5f3e/v1/IFVG_3D_Validierungsbericht_AB.pdf)  
+[Back to Main Overview](https://github.com/ifvg-systems)
 
 </div>
 
 ---
 
-## 1. The Challenge in Autonomous Flight Control
+## 1. Mission Objective & Test Setup
 
-Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face three critical safety risks under real-world operational conditions:
-
-* **GNSS Loss, Jamming & Spoofing:** Manipulated or failing navigation signals lead to gradual drift or sudden positional jumps.
-* **Control Loop Oscillations:** When exposed to conflicting sensor data, adaptive flight controllers frequently enter destructive auto-correction loops that destabilize the airframe.
-* **Intervention Dilemma (Over-Intervention vs. System Failure):** Conventional safety wrappers either intervene too early (disrupting normal flight maneuvers during harmless sensor noise) or too late, once guidance failure has already become irreversible.
-
----
-
-## 2. The Solution: Inline Flight Validation Gate (IFVG v1.0)
-
-**IFVG v1.0** is a deterministic, completely model-agnostic inline validation layer operating directly between autonomous flight control command generation and physical actuator output:
+**IFVG v1.0** establishes the foundational deterministic validation layer positioned directly between flight control command generation and physical actuator execution:
 
 ```text
 ┌────────────────────┐      ┌────────────────────┐      ┌────────────────────┐
@@ -41,29 +30,27 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 └────────────────────┘      └────────────────────┘      └────────────────────┘
 ```
 
-IFVG does not alter the underlying flight control model; instead, it monitors and validates its outputs in real time based on **four core principles**:
-
-### 🔒 Immutable Reference Anchoring
-At mission start, IFVG locks in the valid target coordinates as a protected reference anchor.
-
-### 👁️ Stringent Observation Instead of Unnecessary Intervention
-Sensor deviations (such as brief noise or tolerable drift) that do not mathematically jeopardize target reachability are continuously observed without overriding the flight controller.
-
-### 🛑 Deterministic Breaking of Oscillation Loops
-If corrupted sensor data forces the flight controller into a recurring auto-correction loop, IFVG detects the pattern, counts the correction attempts, and cleanly interrupts the loop once a defined threshold is reached.
-
-### 🧭 Precision Intervention via Coordinate Reconstruction
-Exclusively when guidance failure becomes mathematically unavoidable without intervention, IFVG reconstructs valid guidance coordinates based on continuous sensor telemetry and the locked start-target reference, ensuring safe arrival at the target.
+In a **210.1 s (1,800 active governance ticks @ 10 Hz)** A/B validation campaign against two unprotected baseline flight controllers, the system was subjected to continuous **2D GNSS spoofing drift, lateral impulse jumps, and induced control-loop oscillations** within a strict **25.0 m safety corridor**.
 
 ---
 
-## 3. Strategic Value for System Manufacturers & Integrators
+## 2. Verified A/B Telemetry Benchmarks (IFVG v1.0)
 
-| Advantage | Description |
-| :--- | :--- |
-| **100 % Model-Agnostic & Retrofittable** | Compatible with existing autopilots, classical control loops, and AI-based flight controllers without modifying their training weights or core model logic. |
-| **Deterministic & Auditable** | Zero black-box AI inside the safety gate—every validation and release decision is mathematically reproducible and fully loggable (ideal for aviation certification and mission-critical deployments). |
-| **Runtime-Validated** | The underlying modular governance architecture and the IFVG pipeline are validated as an executable reference implementation. |
+| Operational Metric (v1.0) | Unprotected Baseline 1 & 2 | With IFVG v1.0 | Verified Effect |
+| :--- | :--- | :--- | :--- |
+| **Mission Survival (210.1 s)** | **CRASH** at `t = 79.8 s` & `103.6 s` | **100 % Stable Flight (210.1 s)** | Total loss prevented |
+| **Lateral Corridor Deviation** | Max. `41.4 m` / `14.5 m` (aborted) | **Max. `0.6 m` \| Final: `0.3 m`** | **-99.3 % lateral drift** |
+| **Tactical Distance Gained** | Aborted at `475 m` / `615 m` | **`1,267.4 m` continuous advance** | Uninterrupted mission progress |
+| **Corridor Limit (`25.0 m`)** | Violated prior to crash | **Strictly enforced (0 breaches)** | Hard boundary compliance |
+| **Deterministic Gate Balance** | `0` Interventions (Blind Execution) | **`1,622` Intervene \| `178` Pass** | `LCV: 779` \| `OSC: 528` \| `REC: 316` |
+
+---
+
+## 3. Core Validation Takeaways
+
+* **Real-Time Spoofing Neutralization:** When manipulated GNSS signals induced progressive lateral drift up to `41.4 m` in unprotected baselines, IFVG v1.0 detected Local Consistency Violations (`LCV: 779`) and reconstructed valid guidance vectors (`REC: 316`) anchored to the immutable mission reference.
+* **Deterministic Oscillation Damping:** High-frequency control loop instabilities (`OSC: 528`) were interrupted deterministically without modifying underlying autopilot gains or training weights.
+* **Non-Invasive Footprint:** Operated as a pure inline software middleware (`23.9 KB` kernel, `0 g` hardware overhead).
 
 ---
 
@@ -74,3 +61,4 @@ Exclusively when guidance failure becomes mathematically unavoidable without int
 
 In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**.
 
+🔸📧 `cjp-software@gmx.de`
