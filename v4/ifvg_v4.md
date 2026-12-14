@@ -11,10 +11,10 @@
   <img width="1349" height="736" alt="1000175025" src="https://github.com/user-attachments/assets/778d8ca8-c19f-487f-b431-0ce86c9b5d4e" />
 
 
-[Missionsbilanz & Telemetriedaten](https://github.com/ifvg-systems/ifvg-systems/blob/0fa041cbf370830bd5bef0c610f6f6c4584ba0e8/v4/IFVG_v4_0_Object_Guard_Swarm_Validation_Report_EN.pdf) 
+[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/0fa041cbf370830bd5bef0c610f6f6c4584ba0e8/v4/IFVG_v4_0_Object_Guard_Swarm_Validation_Report_EN.pdf) 
 
 
-[Zurück zur Hauptübersicht](https://github.com/ifvg-systems)
+[Back to Main Overview](https://github.com/ifvg-systems)
 
 </div>
 
