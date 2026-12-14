@@ -9,7 +9,7 @@ Deterministic Runtime Validation, Oscillation Suppression, and Coordinate Recons
 
 **Sole Inventor & System Architect:** Christian Pohl (`ifvg-systems`)  
 **Validation Level:** TRL 4 Verified (ArduPilot SITL @ 10 Hz, A/B Runs)  
-**IP Status:** DPMA Patent Pending (`DE 10 2026 001 953.2`)
+**IP Status:** DPMA Patent Pending (`DE 10 2026 006 438.4`)
 
 ---
 
