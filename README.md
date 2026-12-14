@@ -35,9 +35,9 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 ---
 
-## 2. The Solution: Inline Flight Validation Gate (IFVG v1.0)
+## 2. The Solution: Inline Flight Validation Gate (IFVG)
 
-**IFVG v1.0** is a deterministic, completely model-agnostic inline validation layer operating directly between autonomous flight control command generation and physical actuator output:
+**IFVG** is a deterministic, completely model-agnostic inline validation layer operating directly between autonomous flight control command generation and physical actuator output:
 
 ```text
 ┌────────────────────┐      ┌────────────────────┐      ┌────────────────────┐
