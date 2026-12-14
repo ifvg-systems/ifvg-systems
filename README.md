@@ -8,6 +8,13 @@
 
 *<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware</div>*
 
+
+<div align="center">
+  
+[💡 IFVG - Master Validation Summary 💡](/IFVG_Master_Validation_Summary_EN.pdf) 
+
+</div>
+
 ---
 
 ## 1. The Challenge in Autonomous Flight Control
@@ -64,12 +71,6 @@ The **Inline Flight Validation Gate (IFVG)** operates as a non-invasive determin
 * **Hardware & Model Agnostic:** Compatible with standard flight stacks (e.g., ArduPilot SITL / hardware) with **23.9 KB** code footprint and **0 g** hardware overhead.
 * **Deterministic 7-Layer Pipeline:** Real-time anomaly filtering (Local Consistency Violations / LCV) and trajectory reconstruction.
 * **Black-Box Verified:** Proven resilience under combined 3D electronic warfare (EW), spoofing, jamming, and oscillatory interference.
-
-<div align="center">
-  
-[💡 IFVG - Master Validation Summary 💡](/IFVG_Master_Validation_Summary_EN.pdf) 
-
-</div>
 
 ---  
 
