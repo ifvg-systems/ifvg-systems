@@ -21,7 +21,7 @@
 
 <div align="center">  
 
-[📄 A/B Mission Balance & Telemetry Comparison (LEO 550 km)](IFVG_v5_0_Validation_Report_EN.pdf)
+[📄 A/B Mission Balance & Telemetry Comparison (LEO 550 km)](IFVG_v5_0_Orbital_Validation_Dossier_Final.pdf)
 
 [⬅️ Back to Main Overview](https://github.com/ifvg-systems)
 
