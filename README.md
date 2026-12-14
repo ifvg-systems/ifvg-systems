@@ -27,6 +27,14 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 ---
 
+<div align="center">
+  
+***A Question: Why bolt 4 kg of extra hardware onto an airframe when 23.9 KB of deterministic software does the job? 🛠️⚖️***
+
+</div>
+
+---
+
 ## 2. The Solution: Inline Flight Validation Gate (IFVG v1.0)
 
 **IFVG v1.0** is a deterministic, completely model-agnostic inline validation layer operating directly between autonomous flight control command generation and physical actuator output:
