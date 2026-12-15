@@ -55,14 +55,17 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
   
 *A Question: Why bolt 4 kg of extra hardware onto an airframe when 23.9 KB of deterministic software does the job? 🛠️⚖️*
 
-</div>
 
 ---
 
-![replay](/media/GIF_20261215_210011_301.gif)
+![replay](/media/GIF_20261215_210011_301.gif) 
 
-</div>
-___
+
+</div> 
+
+
+___ 
+
 
 ## 2. The Solution: Inline Flight Validation Gate (IFVG)
 
