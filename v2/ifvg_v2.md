@@ -6,16 +6,17 @@
 
 > **Validated Test Environment:** 3D Simulation (ArduPilot SITL / MAVLink / Mission Planner)  
 > **Mission Duration:** 210.1 s (1,915 Ticks) under combined 3D EW multi-vector interference (W1–W6)  
-> **IP Protection Status:** Black-Box Telemetry Documentation (DPMA Patent Application Pending)
 
 --- 
-<div align="center"> 
+<div align="center">  
 
-<img width="1408" height="768" alt="1000171615" src="https://github.com/user-attachments/assets/aba13540-4852-45e4-9d79-b77ea9328b2b" />
+
+![IFVG v2.0 3D Telemetry Replay](/media/ifvg_v2.gif)
+
+---
+
   
-[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/78e2b878a286c6e62b11efc15e81f86584f273b8/v2/IFVG_v2.0_A_B_Validierung_Technischer_Pruefbericht.pdf) 
-
-![IFVG v2.0 3D Telemetry Replay](media/ifvg_v2.gif)
+[Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/78e2b878a286c6e62b11efc15e81f86584f273b8/v2/IFVG_v2.0_A_B_Validierung_Technischer_Pruefbericht.pdf)  
 
 [Back to Main Overview](https://github.com/ifvg-systems) 
 </div>
