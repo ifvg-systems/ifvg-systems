@@ -33,6 +33,8 @@
 
 ---
 
+![IFVG v5.0 3D Telemetry Replay](/media/ifvg_v5_leo_Replay.gif)
+
 <p align="center">
   <i>Mission Objective: Autonomous orbit preservation, multi-vector EW immunity, and propellant-minimal debris conjunction evasion in Low Earth Orbit.</i>
 </p>
