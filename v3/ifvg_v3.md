@@ -7,7 +7,6 @@
 
 > **Architecture Status:** Completed & Validated (210.1 s / 2,102 Ticks @ 10 Hz)  
 > **Hardware Readiness:** Ready for adaptation onto real-world swarm platforms  
-> **IP Protection Status:** DPMA Patent Application Pending | Black-Box Telemetry Evaluation
 
 ---
 
