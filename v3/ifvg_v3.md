@@ -11,7 +11,7 @@
 
 ---
 
-<img width="1344" height="756" alt="1000175328" src="https://github.com/user-attachments/assets/a2143af5-64e6-451b-a431-24569b4bf955" />
+![IFVG v3.0 3D Telemetry Replay](/media/ifvg_v3.0.gif)
 
 <div align="center">  
 
