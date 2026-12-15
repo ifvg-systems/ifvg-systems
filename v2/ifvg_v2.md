@@ -15,6 +15,8 @@
   
 [Mission Balance & Telemetry Data](https://github.com/ifvg-systems/ifvg-systems/blob/78e2b878a286c6e62b11efc15e81f86584f273b8/v2/IFVG_v2.0_A_B_Validierung_Technischer_Pruefbericht.pdf) 
 
+![IFVG v2.0 3D Telemetry Replay](media/ifvg_v2.gif)
+
 [Back to Main Overview](https://github.com/ifvg-systems) 
 </div>
 
