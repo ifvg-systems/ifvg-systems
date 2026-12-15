@@ -58,7 +58,7 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 ---
 
-![replay](/media/GIF_20261215_210011_301.gif) 
+![replay](/media/ifvg_v4_swarm_en.gif) 
 
 
 </div> 
