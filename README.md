@@ -15,7 +15,7 @@
   <table>
     <tr>
       <td align="center" width="25%">
-        <img src="/media/GIF_20261216_135751_441.gif" width="100%" alt="IFVG v2.0" /><br />
+        <img src="/media/ifvg_v2.gif" width="100%" alt="IFVG v2.0" /><br />
         <sub><b>🛡️ v2.0 3D-Governance</b></sub>
       </td>
       <td align="center" width="25%">
