@@ -38,6 +38,11 @@ Under heavy electronic warfare interference (vertical altitude spoofing, 6 Hz os
 
 ---
 
+![IFVG v2.0 3D Telemetry Replay](/media/v2.gif)
+
+
+---
+
 ## Core Capabilities of Expansion Stage v2.0
 
 * **Kinematic Evasive Governance (Level 3):** Pursuer approaches deterministically trigger a 1.5 s evasive maneuver (lateral hook + controlled dive while strictly maintaining `Z_min_safe = 24.0 m`) and guide the system precisely back onto the nominal trajectory.
