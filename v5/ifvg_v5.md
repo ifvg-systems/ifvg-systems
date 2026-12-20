@@ -52,7 +52,7 @@
 
 --- 
 
-![IFVG v5.0 3D Telemetry Replay](/media/v5_leo_replay.gif)  
+![IFVG v5.0 3D Telemetry Replay](/media/v5.gif)  
 
 ---
 
