@@ -79,7 +79,10 @@ ___
 └────────────────────┘      └────────────────────┘      └────────────────────┘
 ```
 
-IFVG does not alter the underlying flight control model; instead, it monitors and validates its outputs in real time based on **four core principles**:
+IFVG does not alter the underlying flight control model; instead, it monitors and validates its outputs in real time based on **four core principles**:  
+
+<img width="895" height="1120" alt="1000176387" src="https://github.com/user-attachments/assets/853006ce-5970-442b-9b69-4b10f666dd83" />
+
 
 ### 🔒 Immutable Reference Anchoring
 At mission start, IFVG locks in the valid target coordinates as a protected reference anchor.
