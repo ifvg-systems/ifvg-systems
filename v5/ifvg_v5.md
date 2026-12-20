@@ -50,6 +50,10 @@
 * **Deterministic Debris Conjunction Avoidance:** Executes a fuel-minimal `+2.24 km` radial raise (`1.36 m/s` Delta-V) during a space-debris conjunction event at `t = 2,700 s`, maintaining a **2,386.8 m safe miss distance** (well above the `1,000.0 m` veto threshold) before returning precisely to the nominal TLE anchor.
 * **Adaptive RF-EMCON Stealth & 100 % Auditability:** Maintains **83.3 % deterministic RF-EMCON radio silence** (including a `30 s` cooldown hysteresis) with fully reproducible, black-box-free decision logic for mission-critical space and constellation platforms.
 
+--- 
+
+![IFVG v5.0 3D Telemetry Replay](/media/v5_leo_replay.gif)  
+
 ---
 
 ### IFVG v5.0 – Deterministic Orbital GNC & Constellation Governance (LEO 550 km)
