@@ -62,7 +62,7 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 ![replay](/media/GIF_20261216_135751_441.gif) 
 
 
-*Autonomous 4-Drone Counter-UAS Tetrahedron Interception* 
+*Autonomous 12-Drone Counter-UAS Tetrahedron Interception* 
 
 
 </div> 
