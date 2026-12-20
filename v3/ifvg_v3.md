@@ -47,3 +47,5 @@ In the **IFVG v3.0** expansion stage, the inline governance architecture coordin
 
 ---
 
+![IFVG v3.0 3D Telemetry Replay](/media/v3.0.gif)
+
