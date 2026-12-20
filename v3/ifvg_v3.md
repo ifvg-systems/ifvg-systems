@@ -25,7 +25,11 @@
 
 ## 1. Mission Overview & Scenario
 
-In the **IFVG v3.0** expansion stage, the inline governance architecture coordinates a three-drone Search & Rescue (SAR) swarm operating across parallel search corridors (`-30 m`, `0 m`, `+30 m`) under active electronic warfare. While Drone 1 and Drone 3 operated in nominal corridor conditions, Drone 2 was repeatedly subjected to six cyclical interference scenarios (**W1 through W6**: 3D-Spoof-Jump, 3D-Oscillation, 3D-Jam+Drift, 3D-Soft-Spoof, and 3D-BLITZ).
+In the **IFVG v3.0** expansion stage, the inline governance architecture coordinates a three-drone Search & Rescue (SAR) swarm operating across parallel search corridors (`-30 m`, `0 m`, `+30 m`) under active electronic warfare. While Drone 1 and Drone 3 operated in nominal corridor conditions, Drone 2 was repeatedly subjected to six cyclical interference scenarios (**W1 through W6**: 3D-Spoof-Jump, 3D-Oscillation, 3D-Jam+Drift, 3D-Soft-Spoof, and 3D-BLITZ). 
+
+---
+
+![IFVG v3.0 3D Telemetry Replay](/media/v3.gif)
 
 ---
 
