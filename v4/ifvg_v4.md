@@ -18,6 +18,10 @@
 
 </div>
 
+---  
+
+![IFVG v4.0 3D Telemetry Replay](/media/v4.gif) 
+
 ---
 
 > ✅ **Validation Status: 100% Passed in 5-Instance 3D-SITL Benchmark (ArduPilot)**  
