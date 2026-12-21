@@ -1,4 +1,4 @@
-<dif align="Center">
+<div align="Center"> 
   
 ## 📊 IFVG — Live Project Status & TRL 4 → TRL 6 Roadmap
 
@@ -12,7 +12,9 @@
 ![Next Milestone](https://img.shields.io/badge/Next_Phase-TRL_5_→_TRL_6-0288D1?style=for-the-badge&logo=rocket&logoColor=white)
 ![Footprint](https://img.shields.io/badge/Footprint-23.9_KB_|_0_g_Hardware-263238?style=for-the-badge&logo=microchip&logoColor=white)
 ![Patent](https://img.shields.io/badge/DPMA-DE_10_2026_006_438.4-FF6D00?style=for-the-badge&logo=gitbook&logoColor=white)
-![BAFA](https://img.shields.io/badge/BAFA_AzG-40791977_Submitted-546E7A?style=for-the-badge&logo=shield&logoColor=white)
+![BAFA](https://img.shields.io/badge/BAFA_AzG-40791977_Submitted-546E7A?style=for-the-badge&logo=shield&logoColor=white) 
+
+---
 
 > **🎯 Mission & System Summary:**  
 > The **Inline Flight Validation Gate (`IFVG`, `23.9 KB` / `0 g` hardware overhead)** is a deterministic runtime assurance and signal governance middleware that renders unmanned and autonomous platforms immune to electronic warfare, severe electromagnetic interference (`380 kV`), and sensor blackouts.  
