@@ -1,7 +1,9 @@
-# 📊 IFVG — Live Project Status & TRL 4 → TRL 6 Roadmap
+<dif align=”center”
+## 📊 IFVG — Live Project Status & TRL 4 → TRL 6 Roadmap
 
-<img width="1376" height="768" alt="IFVG_Logo" src="https://github.com/user-attachments/assets/c14ddcdd-4976-4eeb-84fe-b4af673e23d4" />
+<img width="1221" height="481" alt="IFVG_Logo" src="https://github.com/user-attachments/assets/c14ddcdd-4976-4eeb-84fe-b4af673e23d4" />  
 
+---
 
 ![Status](https://img.shields.io/badge/Current_Maturity-TRL_4_Verified-00C853?style=for-the-badge&logo=checkmarx&logoColor=white)
 ![Next Milestone](https://img.shields.io/badge/Next_Phase-TRL_5_→_TRL_6-0288D1?style=for-the-badge&logo=rocket&logoColor=white)
