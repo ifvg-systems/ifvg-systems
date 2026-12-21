@@ -16,6 +16,10 @@
 
 ---
 
+[Back to Main Overview](https://github.com/ifvg-systems) 
+
+---
+
 > **🎯 Mission & System Summary:**  
 > The **Inline Flight Validation Gate (`IFVG`, `23.9 KB` / `0 g` hardware overhead)** is a deterministic runtime assurance and signal governance middleware that renders unmanned and autonomous platforms immune to electronic warfare, severe electromagnetic interference (`380 kV`), and sensor blackouts.  
 > **Technology Readiness Level 4 (`TRL 4`)** has been formally completed across single-UAV, multi-drone swarm, high-voltage EMI, and orbital (`550 km LEO`) scenarios with **`0.0 m` final lateral error**. The program is now advancing through **regulatory classification** and **cross-domain kinematic expansion** toward **Hardware-in-the-Loop (`TRL 5`)** and **live field deployment (`TRL 6`)**.
@@ -94,9 +98,5 @@
 
 ---
 
-> 💡 **Want to inspect the raw telemetry and 3D visualizations?**  
-> Return to the **[Main Overview](README.md)** to explore individual validation reports (`v1.0` – `v5.0`), 3D mesh plots, and full-mission telemetry PDFs.
-
 *Last Updated: December 21, 2026 | Inventor & System Architect: Christian Pohl (`cjp-software@gmx.de`)*
 
-[← Back to Main Overview](README.md)
