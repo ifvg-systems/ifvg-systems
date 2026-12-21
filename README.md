@@ -55,7 +55,7 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 <div align="center">  
 
-What happens when 380-kV EMI, a 50-second GNSS blackout, 17 m/s crosswind, and active pulse jamming hit simultaneously
+🎯 What happens when 380-kV EMI, a 50-second GNSS blackout, 17 m/s crosswind, and active pulse jamming hit simultaneously
 
 ![replay](/media/ad.gif)
 
