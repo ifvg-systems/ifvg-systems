@@ -1,7 +1,10 @@
-<dif align=”center”
+<dif align="Center">
+  
 ## 📊 IFVG — Live Project Status & TRL 4 → TRL 6 Roadmap
 
-<img width="1221" height="481" alt="IFVG_Logo" src="https://github.com/user-attachments/assets/c14ddcdd-4976-4eeb-84fe-b4af673e23d4" />  
+<img width="1221" height="568" alt="1000170732" src="https://github.com/user-attachments/assets/ed9a5ec4-8015-4b09-b3cf-122f2279867c" />
+
+</div>
 
 ---
 
