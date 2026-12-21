@@ -37,7 +37,9 @@
   
 [💡 IFVG - Master Validation Summary 💡](/IFVG_Master_Validation_Summary_EN.pdf)  
 
-[🚨Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)
+[🚨IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf) 
+
+[📊IFVG-Live Project Status & TRL 4 → TRL 6 Roadmap](roadmap/project_status.md)
 
 </div>
 
