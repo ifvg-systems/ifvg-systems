@@ -54,4 +54,15 @@
 
 <p align="center">
   <sub>DPMA Patent Pending (DE 10 2026 001 953.2 / DE 10 2026 005 602.0) | Inventor & System Architect: Christian Pohl (<code>ifvg-systems</code>)</sub>
-</p>
+</p> 
+
+<div align="center">
+
+🔸📧 `cjp-software@gmx.de` 
+
+![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v4/ifvg_v4.md.svg) 
+
+</div>
+
+
+
