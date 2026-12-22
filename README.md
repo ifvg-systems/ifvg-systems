@@ -1,4 +1,4 @@
-![](https://ifvgcounter.goatcounter.com/count) 
+![](ifvgcounter.goatcounter.com/count) 
 
 <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
 <div align="center">INLINE FLIGHT VALIDATION GATE</div> 
