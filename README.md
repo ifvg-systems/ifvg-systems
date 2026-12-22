@@ -185,6 +185,8 @@ In-depth technical insights—specifically the full layer architecture, mathemat
 🔸📧 cjp-software@gmx.de
 </div>
 
+<script data-goatcounter="https://ifvgcounter.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 <!--
 **IFVG-SYSTEMS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
