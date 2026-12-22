@@ -1,5 +1,3 @@
-![](https://ifvgcounter.goatcounter.com/count?p=/ifvg-systems) 
-
 <img width="1221" height="481" alt="image_bdf4d10f~2" src="https://github.com/user-attachments/assets/b4ec180f-c329-411d-8960-e80c2f3cf1d3" />
 <div align="center">INLINE FLIGHT VALIDATION GATE</div> 
 
@@ -186,7 +184,9 @@ In-depth technical insights—specifically the full layer architecture, mathemat
 🔸📧 cjp-software@gmx.de
 </div>
 
-![](https://ifvgcounter.goatcounter.com/count?p=/ifvg-systems)
+![Besucher](https://hits.sh)
+
+ 
 
 
 <!--
