@@ -64,4 +64,7 @@ In a **210.1 s (1,800 active governance ticks @ 10 Hz)** A/B validation campaign
 
 In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**.
 
-🔸📧 `cjp-software@gmx.de`
+🔸📧 `cjp-software@gmx.de` 
+
+![Besucher](hits.sh/github.com/ifvg-systems/ifvg-systems/v1/ifvg_v1.svg)
+
