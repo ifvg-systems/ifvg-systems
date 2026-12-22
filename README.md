@@ -184,7 +184,7 @@ In-depth technical insights—specifically the full layer architecture, mathemat
 🔸📧 cjp-software@gmx.de
 </div>
 
-![Besucher](https://hits.sh)
+![Besucher](https://hits.sh.svg)
 
  
 
