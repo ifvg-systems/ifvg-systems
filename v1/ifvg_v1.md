@@ -62,9 +62,13 @@ In a **210.1 s (1,800 active governance ticks @ 10 Hz)** A/B validation campaign
 > ⚠️ **Legal Notice & IP Protection**  
 > This document is provided strictly for non-binding preliminary information. All concepts, methods, and system architectures described herein are the subject of pending patent applications at the **German Patent and Trade Mark Office (DPMA)**.
 
-In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**.
+In-depth technical insights—specifically the full layer architecture, mathematical metrics, threshold models, as well as runtime validation data and simulation results—are disclosed exclusively upon execution of a strict, mutual **Non-Disclosure Agreement (NDA)**. 
+
+<div align="center">
 
 🔸📧 `cjp-software@gmx.de` 
 
-![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v1/ifvg_v1.md.svg)
+![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v1/ifvg_v1.md.svg) 
+
+</div>
 
