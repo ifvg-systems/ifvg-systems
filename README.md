@@ -59,7 +59,7 @@ Modern autonomous aerial systems (UAVs) and AI-assisted flight controllers face 
 
 🎯 What happens when 380-kV EMI, a 50-second GNSS blackout, 17 m/s crosswind, and active pulse jamming hit simultaneously
 
-![replay](/media/ad.gif)
+![replay](/media/adt.gif)
 
 Answer:
 Nothing. IFVG is simply carrying out its mission 🫡
