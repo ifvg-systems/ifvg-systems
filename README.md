@@ -185,7 +185,7 @@ In-depth technical insights—specifically the full layer architecture, mathemat
 🔸📧 cjp-software@gmx.de
 </div>
 
-![](https://ifvgcounter.goatcounter.com/count?p=/github-readme)
+![](https://ifvgcounter.goatcounter.com/count?p=https://github.com/ifvg-systems)
 
 
 <!--
