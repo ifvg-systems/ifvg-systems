@@ -50,6 +50,14 @@ Under heavy electronic warfare interference (vertical altitude spoofing, 6 Hz os
 * **Adaptive Signature Control:** Continuous reduction of electromagnetic emissions (**86.7 % EMCON radio silence**).
 * **Non-Invasive Integration:** Operates model- and hardware-agnostically directly within the MAVLink data stream without modifying the flight control core.
 
----
+--- 
+
+<div align="center">
+
+🔸📧 `cjp-software@gmx.de` 
+
+![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v2/ifvg_v2.md.svg) 
+
+</div>
 
 
