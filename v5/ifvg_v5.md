@@ -64,4 +64,13 @@ Scaling the exact same **23.9 KB** governance architecture (`0 g` hardware overh
 
 <p align="center">
   <sub>Confidential Pre-Release Documentation (DPMA Patent Applications Pending) | Inventor &amp; Architect: Christian Pohl (<code>ifvg-systems</code>)</sub>
-</p>
+</p> 
+
+<div align="center">
+
+🔸📧 `cjp-software@gmx.de` 
+
+![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v5/ifvg_v5.md.svg) 
+
+</div>
+
