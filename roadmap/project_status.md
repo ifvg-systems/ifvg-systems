@@ -103,3 +103,10 @@
 
 *Last Updated: December 21, 2026 | Inventor & System Architect: Christian Pohl (`cjp-software@gmx.de`)*
 
+<div align="center">
+
+🔸📧 `cjp-software@gmx.de` 
+
+![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v2/ifvg_v2.md.svg) 
+
+</div>
