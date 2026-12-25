@@ -105,8 +105,6 @@
 
 <div align="center">
 
-🔸📧 `cjp-software@gmx.de` 
-
-![Besucher](https://hits.sh/github.com/ifvg-systems/ifvg-systems/v2/ifvg_v2.md.svg) 
+![Besucher](https://hits.sh/github.com/ifvg-systems/roadmap/project_status.md.svg) 
 
 </div>
