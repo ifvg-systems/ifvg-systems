@@ -35,14 +35,18 @@
 ---
 
 ## 🎯 New TRL4 test results 
-✅ **[IFVG | GPS OFF](v2/IFVG_v2_0_STG_Validation_Report_EN.pdf)**  
-• 9.5 minutes of complete GPS outage<br> 
-• 0.0 m final horizontal deviation<br>
-• 35 m target altitude maintained 
-   (without drift)
- 
-✅ **[🎯IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)** 
+✅ **[IFVG | GPS OFF](v2/IFVG_v2_0_STG_Validation_Report_EN.pdf)** 
 
+• 9.5 MINUTES OF COMPLETE GPS OUTAGE <br>
+• 0.0 M FINAL HORIZONTAL DEVIATION <br>
+• 35 M TARGET ALTITUDE MAINTAINED (WITHOUT DRIFT)
+ 
+✅ **[IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)**<br> 
+<br> 
+• 0.0 m FINAL LATERAL OFFSET (MAX 0.5 M) <br>
+• 35.0 m FINAL ALTITUDE (0.0 M ERROR <br>
+• 1,527/2,119 LCV TRIGGERS/INTERVENTIONS <br>
+• 82.6% AUTOMATED EMCON SILENCE
 
 [📊IFVG-Live Project Status & TRL 4 → TRL 6 Roadmap](roadmap/project_status.md)
 
