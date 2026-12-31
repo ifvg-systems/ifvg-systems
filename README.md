@@ -32,19 +32,19 @@
   </table>
 </div>
 
+---
   
 [💡 IFVG - Master Validation Summary 💡](/IFVG_Master_Validation_Summary_EN.pdf)  
 
----
+[🎯Valide performance record
+(GNSS-denied)](v2/IFVG_v2_0_STG_Validation_Report_EN.pdf) 
 
-*Validated performance record
-(GNSS-denied)<br>
  • 9.5 minutes of complete GPS outage<br>
  • 0.0 m final horizontal deviation<br>
  • 35 m target altitude maintained 
-   (without drift)*
+   (without drift)
 
-[🚨IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)  
+[🎯IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)  
 
 ---
 
