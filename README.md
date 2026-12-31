@@ -6,9 +6,6 @@
 
 *<div align="center">autopilot --> 🛡️IFVG🛡️ --> Hardware</div>*
 
-
-<div align="center">
-
 <div align="center">
   <table>
     <tr>
@@ -30,27 +27,23 @@
       </td>
     </tr>
   </table>
-</div>
 
----
-  
 [💡 IFVG - Master Validation Summary 💡](/IFVG_Master_Validation_Summary_EN.pdf)  
 
-[🎯Valide performance record
-(GNSS-denied)](v2/IFVG_v2_0_STG_Validation_Report_EN.pdf) 
+</div> 
 
- • 9.5 minutes of complete GPS outage<br>
+---
+
+## 🎯 TRL4 Textbox 
+✅ **[IFVG | GPS OFF](v2/IFVG_v2_0_STG_Validation_Report_EN.pdf)**  
+• 9.5 minutes of complete GPS outage<br>
  • 0.0 m final horizontal deviation<br>
  • 35 m target altitude maintained 
    (without drift)
-
+ 
 [🎯IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)  
 
----
-
 [📊IFVG-Live Project Status & TRL 4 → TRL 6 Roadmap](roadmap/project_status.md)
-
-</div>
 
 ---
 
