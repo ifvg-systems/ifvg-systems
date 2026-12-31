@@ -48,7 +48,7 @@
 • 1,527/2,119 LCV TRIGGERS/INTERVENTIONS <br>
 • 82.6% AUTOMATED EMCON SILENCE 
 
-✅ **[IFVG | Swarm Reconnaissance & SIGINT (EW / GPS-OFF)](HIER_DEINEN_LINK_EINFÜGEN)**
+✅ **[IFVG | Swarm Reconnaissance & SIGINT (EW / GPS-OFF)](v4/IFVG_v4_0_Validation_Telemetry_Balance_EN.pdf)**
 
 • 65.0 S GPS OUTAGE (0.0 M FINAL DEVIATION)
 • 1,816 SPOOFING (100% JUMPS BLOCKED) <br>
