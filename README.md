@@ -41,14 +41,12 @@
 • 0.0 M FINAL HORIZONTAL DEVIATION <br>
 • 35 M TARGET ALTITUDE MAINTAINED (WITHOUT DRIFT)
  
-✅ **[IFVG-Multi-Vector GNSS Spoofing, Blackout & Crosswind Test](v2/test_new.pdf)**<br> 
-<br> 
+✅ **[IFVG-Multi-Vector GNSS Spoofing & Crosswind Test](v2/test_new.pdf)**<br> 
+
 • 0.0 m FINAL LATERAL OFFSET (MAX 0.5 M) <br>
 • 35.0 m FINAL ALTITUDE (0.0 M ERROR <br>
 • 1,527/2,119 LCV TRIGGERS/INTERVENTIONS <br>
 • 82.6% AUTOMATED EMCON SILENCE
-
-[📊IFVG-Live Project Status & TRL 4 → TRL 6 Roadmap](roadmap/project_status.md)
 
 ---
 
